@@ -380,7 +380,7 @@ version 711
 	55 55 55
 	highway8.mdl
 	highway8_mdl_033
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -396,7 +396,7 @@ version 711
 	55 55 55
 	HighwayBridge1.mdl
 	HighwayBridge_033
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -412,7 +412,7 @@ version 711
 	55 55 55
 	HighwayJoinHihgway2.mdl
 	HighwayJoinHihg_038
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -428,7 +428,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -444,7 +444,7 @@ version 711
 	55 55 55
 	freewayscurve.mdl
 	freewayscurve_053
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -460,7 +460,7 @@ version 711
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -476,7 +476,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -492,7 +492,7 @@ version 711
 	55 55 55
 	HighwayBridge2.mdl
 	HighwayBridge2_065
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -508,7 +508,7 @@ version 711
 	55 55 55
 	freewayscurve.mdl
 	freewayscurve_053
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -524,7 +524,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -540,7 +540,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -556,7 +556,7 @@ version 711
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -572,7 +572,7 @@ version 711
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -588,7 +588,7 @@ version 711
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -604,7 +604,7 @@ version 711
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -620,7 +620,7 @@ version 711
 	55 55 55
 	freewaystraight1.mdl
 	freewaystraight_094
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -636,7 +636,7 @@ version 711
 	55 55 55
 	HighwayJoinHihgway2.mdl
 	HighwayJoinHihg_038
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -652,7 +652,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -668,7 +668,7 @@ version 711
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
-	ndef
+	AStaticObject
 	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 	0000
 	0
@@ -678,1412 +678,1060 @@ version 711
 	mtlSSRTest
 }
 { //model
-	7
+	3
 	31219.048828 978 -235
 	180 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	20223 -14697 590
 	180 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	14035.494141 -15797.094727 819
 	0 0 0
 	55 55 55
 	HighwayBridge2.mdl
 	HighwayBridge2_065
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	7848 -14697 589.499817
 	90 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	5648 -11122 590
 	270 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	2073 -8922 590
 	90 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	2211 -121 590
 	0 0 0
 	55 55 55
 	HighwayJoinHihgway2.mdl
 	HighwayJoinHihg_038
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	6886 -122 590
 	180 0 0
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	4411 -122 707
 	90 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	4961 -122 707
 	90 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 -6035 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 -6585 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 -6997.101563 707.49292
 	180 0 0
 	55 55 55
 	freewaystraight1.mdl
 	freewaystraight_094
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 -5485 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 -4935 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 -4385 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 -3835 708
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 3591 707
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	973 4141 707
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 4691 707
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 5241 707
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 5791 707
 	180 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25998 4691 590
 	90 0 0
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	975 7716 589.699829
 	270 0 0
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	2069 11153 -235
 	0 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	4131 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	4681 12253 -116.999969
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	5231 12253 -116.999939
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	5781 12253 -116.999908
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	6331 12253 -116.999878
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	6881 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	7431 12253 -116.999969
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	7981 12253 -116.999939
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	8531 12253 -116.999908
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	9081 12253 -116.999878
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	9631 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	10181 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	10731 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	11281 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	11831 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	12381 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	12931 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	13481 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	14031 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	14581 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	15131 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	15681 12253 -117.000092
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	16231 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	16781 12253 -117.000031
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	17331 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	17881 12253 -117.000122
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	18431 12253 -117.000092
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	18981 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	19531 12253 -117.000031
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	20081 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	31219 11153 -235
 	270 0 0
 	55 55 55
 	highwaycurve1.mdl
 	highwaycurve1_048
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	20631 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	21181 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	21731 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	22281 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	22831 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	23381 12253 -117.000092
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	23931 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	24481 12253 -117.000031
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	26957 12254 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25031 12253 -117.000061
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	27507 12253 -117.000031
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	28057 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	28607 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	29157 12253 -117
 	270 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 3040.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 3590.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 4140.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 4690.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 5240.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 5790.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 6340.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 6890.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 7440.5 -117.500847
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 7990.5 -117.501091
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 8540.5 -117.501091
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	32319 9090.5 -117.501091
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25995 12253 116
 	90 0 0
 	55 55 55
 	freewayjoinfreeway.mdl
 	freewayjoinfree_273
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25998 7991 590
 	270 0 0
 	55 55 55
 	freewaylifthighway.mdl
 	freewaylifthigh_058
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25998 9916 -118
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25998 10466 -118
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25998 11016 -118
 	0 0 0
 	55 55 55
 	freewaystraight2.mdl
 	freewaystraight_082
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
-	7
+	3
 	25995 11428 -117
 	0 0 0
 	55 55 55
 	freewaystraight1.mdl
 	freewaystraight_298
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
 	7
@@ -2742,20 +2390,16 @@ version 711
 	211 212 1027.357056 0 0 0
 }
 { //model
-	7
+	3
 	16704 26519 915
 	90 0 0
 	20.126942 20.126942 20.126942
 	trafficlight.mdl
 	trafficlight_140
 	ndef
-	0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+	0 0 0 0 0 0 0 0
 	0000001000000000
 	0
-	50
-	0
-	0
-	mtlSSRTest
 }
 { //model
 	7

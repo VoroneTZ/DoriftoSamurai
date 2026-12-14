@@ -1345,6 +1345,10 @@ function smoke_part_func(PARTICLE *p)
 	p.event = smoke_part_fader;
 }
 
+action AStaticObject()
+{
+	pXent_settype(me, PH_STATIC, PH_POLY);
+}
 
 action ACar() {
   wait(1);
@@ -1867,6 +1871,8 @@ start:
   FDestroyMe = 1;
   wait(-2);
   level_load("1.wmb");
+    pXent_settype(NULL, PH_STATIC, PH_POLY);
+  pX_setgravity(vector(0, 0, -9.81));
   init_scene_capture();
   if (FSelect == 4) {
     ent_create("rsx.mdl", _vec(11650, 26868, 885), ACar);
@@ -1930,8 +1936,7 @@ start:
     vidhandle2 = media_loop("1.mp3", NULL, 100);
   }
 
-  pXent_settype(NULL, PH_STATIC, PH_POLY);
-  pX_setgravity(vector(0, 0, -9.81));
+
 
   while (player.skill19 < 12) {
     wait(1);
