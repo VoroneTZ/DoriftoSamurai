@@ -4,7 +4,7 @@
 #include <ackphysx.h>
 #include <camera.c>
 #include <default.c>
-
+#include "SSRRef.c"
 #include "mtlFX.c"
 var vg;
 var lap;
@@ -342,12 +342,12 @@ action ACar_Enemy() {
   var carai_engine = ent_playloop(my, carai1_wav, 6000);
 
   while (my.alpha < 100) {
-    my.alpha += 1;
+    my.alpha += 5*time_step;
     pXent_addforcelocal(me, _vec(100 * cos(my.pan), 100 * sin(my.pan), 0), _vec(100, 0, 0));
     wait(1);
   }
   reset(my, TRANSLUCENT);
-  AssignEnvMap(my);
+  AssignStaticEnvMap(my);
   var lanim, lamin2;
   
    pXent_setcollisionflag(me, player, NX_NOTIFY_ON_START_TOUCH);
@@ -868,14 +868,14 @@ action ACar_Traffic() {
   	me.event = car_impact;
 
   while (my.alpha < 100) {
-    my.alpha += 1;
+    my.alpha += 5*time_step;
     pXent_addforcelocal(me, _vec(100 * cos(my.pan), 100 * sin(my.pan), 0), _vec(100, 0, 0));
     wait(1);
   }
   my.alpha = 100;
   reset(my, TRANSLUCENT);
   wait(1);
-  AssignEnvMap(my);
+  AssignStaticEnvMap(my);
   var lanim, lamin2;
   while (1) {
 
@@ -1796,7 +1796,7 @@ function main() {
 
   winner_panel.pos_y = screen_size.y / 2;
   winner_panel.pos_x = (screen_size.x / 2) - 250;
-
+fps_max = 60;
 start:
   FDestroyMe = 1;
   FCar1 = NULL;
@@ -1810,6 +1810,7 @@ start:
   vidhandle = media_loop("3.mp3", NULL, 100);
 
   level_load("2.wmb");
+  init_scene_capture();
   wait(1);
   camera.x = 0;
   camera.y = 0;
@@ -1821,17 +1822,19 @@ start:
   while (FSelect == 0) {
     if (key_a) {
       LTarget = camera.pan - 90;
-      while (camera.pan != LTarget) {
-        camera.pan -= 1;
+      while (camera.pan > LTarget) {
+        camera.pan -= 10*time_step;
         wait(1);
       }
+      camera.pan = LTarget;
     }
     if (key_d) {
       LTarget = camera.pan + 90;
-      while (camera.pan != LTarget) {
-        camera.pan += 1;
+      while (camera.pan < LTarget) {
+        camera.pan += 10*time_step;
         wait(1);
       }
+      camera.pan = LTarget;
     }
     vg = camera.pan;
     if (camera.pan >= 360) {
@@ -1864,6 +1867,7 @@ start:
   FDestroyMe = 1;
   wait(-2);
   level_load("1.wmb");
+  init_scene_capture();
   if (FSelect == 4) {
     ent_create("rsx.mdl", _vec(11650, 26868, 885), ACar);
   }
